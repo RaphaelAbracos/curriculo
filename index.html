@@ -1,147 +1,216 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Raphael Batista | Desenvolvedor .NET Pleno · C# · SQL Server</title>
-  <meta name="description" content="Desenvolvedor .NET especializado em aplicações web, APIs e SQL Server (stored procedures). São Paulo, SP.">
-  <meta property="og:title" content="Raphael Batista | Desenvolvedor .NET">
-  <meta property="og:description" content="Desenvolvedor .NET: C#, APIs e SQL Server.">
+  <title>Raphael Batista | Software Developer in São Paulo</title>
+  <meta name="description" content="CV of Raphael Batista, software developer in São Paulo, Brazil. Web applications, APIs and databases.">
+  <meta property="og:title" content="Raphael Batista | Software Developer">
+  <meta property="og:description" content="Web applications, APIs and databases.">
   <meta property="og:type" content="profile">
-  <meta name="theme-color" content="#0b1020">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%236366f1'/><text x='50' y='68' font-size='54' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'>RB</text></svg>">
+  <meta property="og:locale" content="en_US">
+  <meta name="theme-color" content="#17302d">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%230d4f49'/><text x='50' y='68' font-size='50' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'>RB</text></svg>">
+  <link rel="preload" href="fonts/latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts/font.css">
   <link rel="stylesheet" href="css/style.css">
+  <script>
+    try { var t = localStorage.getItem('theme'); if (t === 'light') document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
 </head>
 <body>
-  <a class="skip" href="#main">Pular para o conteúdo</a>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
-  <header class="nav">
-    <div class="wrap nav-in">
-      <a class="logo" href="#top" aria-label="Início">RB<span>.</span></a>
-      <nav aria-label="Principal">
-        <a href="#sobre">Sobre</a>
-        <a href="#experiencia">Experiência</a>
-        <a href="#skills">Skills</a>
-        <a href="#projetos">Projetos</a>
-        <a href="#contato">Contato</a>
+  <div class="opening" id="top">
+    <header class="wrap bar">
+      <nav aria-label="Main" data-i18n-label="nav">
+        <a href="#experiencia" data-i18n="navExperience">Experience</a>
+        <a href="#projetos" data-i18n="navProjects">Projects</a>
+        <a href="#tecnologias" data-i18n="navSkills">Skills</a>
+        <a href="#contato" data-i18n="navContact">Contact</a>
       </nav>
-      <button id="theme" class="icon-btn" type="button" aria-label="Alternar tema">◐</button>
+      <div class="controls">
+        <fieldset class="langs" id="langs" aria-label="Language" data-i18n-label="language" hidden>
+          <label title="English">
+            <input type="radio" name="lang" value="en" aria-label="English" lang="en" autocomplete="off" checked>
+            <svg viewBox="0 0 26 18.2" aria-hidden="true"><path fill="#fff" d="M0 0h26v18.2H0z"/><g fill="#b22234"><path d="M0 0h26v1.4H0z"/><path d="M0 2.8h26v1.4H0z"/><path d="M0 5.6h26v1.4H0z"/><path d="M0 8.4h26v1.4H0z"/><path d="M0 11.2h26v1.4H0z"/><path d="M0 14h26v1.4H0z"/><path d="M0 16.8h26v1.4H0z"/></g><path fill="#3c3b6e" d="M0 0h11.4v9.8H0z"/><g fill="#fff"><circle cx="1.8" cy="1.6" r=".6"/><circle cx="4.4" cy="1.6" r=".6"/><circle cx="7" cy="1.6" r=".6"/><circle cx="9.6" cy="1.6" r=".6"/><circle cx="1.8" cy="4.9" r=".6"/><circle cx="4.4" cy="4.9" r=".6"/><circle cx="7" cy="4.9" r=".6"/><circle cx="9.6" cy="4.9" r=".6"/><circle cx="1.8" cy="8.2" r=".6"/><circle cx="4.4" cy="8.2" r=".6"/><circle cx="7" cy="8.2" r=".6"/><circle cx="9.6" cy="8.2" r=".6"/><circle cx="3.1" cy="3.25" r=".6"/><circle cx="5.7" cy="3.25" r=".6"/><circle cx="8.3" cy="3.25" r=".6"/><circle cx="3.1" cy="6.55" r=".6"/><circle cx="5.7" cy="6.55" r=".6"/><circle cx="8.3" cy="6.55" r=".6"/></g></svg>
+          </label>
+          <label title="Português (Brasil)">
+            <input type="radio" name="lang" value="pt-BR" aria-label="Português (Brasil)" lang="pt-BR" autocomplete="off">
+            <svg viewBox="0 0 26 18.2" aria-hidden="true"><path fill="#009739" d="M0 0h26v18.2H0z"/><path fill="#fedd00" d="M13 1.7 23.9 9.1 13 16.5 2.1 9.1z"/><circle cx="13" cy="9.1" r="4.4" fill="#012169"/><path fill="none" stroke="#fff" stroke-width=".9" d="M8.8 8.1c3-.5 6.1 .4 8.2 2.7"/></svg>
+          </label>
+        </fieldset>
+        <button id="theme" class="icon-btn" type="button" hidden>
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M5.3 18.7l1.5-1.5M17.2 6.800l1.5-1.5"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.3A8.3 8.3 0 0 1 9.7 4a8.3 8.3 0 1 0 10.3 10.3z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="wrap hero">
+      <h1>Raphael Batista</h1>
+      <p class="role"><span data-i18n="role">Software Developer<br>São Paulo, Brazil</span><span class="print-only">linkedin.com/in/raphael-batista-6254671a4<br>github.com/RaphaelAbracos</span></p>
+      <div class="intro">
+        <p data-i18n="intro">I build and maintain web applications, APIs and databases. I have worked in software development since July 2021.</p>
+        <div class="actions">
+          <a class="btn solid" href="https://www.linkedin.com/in/raphael-batista-6254671a4/" target="_blank" rel="noopener" data-i18n="linkedin">Message me on LinkedIn</a>
+          <a class="btn" href="https://github.com/RaphaelAbracos" target="_blank" rel="noopener" data-i18n="github">View GitHub profile</a>
+        </div>
+      </div>
     </div>
-  </header>
+  </div>
 
   <main id="main">
-    <section class="hero wrap" id="top">
-      <h1>Raphael Batista<br><span class="grad">Desenvolvedor .NET</span></h1>
-      <p class="lead">Construo e mantenho aplicações web, APIs e a camada de dados em <strong>SQL Server</strong>. Gosto de código limpo, consultas performáticas e sistemas que continuam funcionando em produção.</p>
-      <div class="cta">
-        <a class="btn primary" href="#contato">Vamos conversar</a>
-        <a class="btn" href="https://github.com/RaphaelAbracos" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/raphael-batista-6254671a4/" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-      <ul class="stats" aria-label="Resumo">
-        <li><b>.NET 6</b><span>Framework · Core · 6</span></li>
-        <li><b>SQL Server</b><span>procedures e manutenção</span></li>
-      </ul>
-    </section>
-
-    <section class="wrap" id="sobre">
-      <h2><i>01</i> Sobre</h2>
-      <div class="card about">
-        <p>Sou desenvolvedor de software formado em Ciências da Computação, com foco no ecossistema Microsoft. Comecei como estagiário e evoluí para analista de desenvolvimento, atuando no ciclo completo: evolução de funcionalidades, correção de falhas, manutenção de sistemas legados e modernização para versões atuais do .NET.</p>
-        <p>No banco de dados, desenvolvo e mantenho <strong>stored procedures</strong> e a base em <strong>SQL Server</strong>, buscando consultas claras, seguras e eficientes. Fora do trabalho, estudo front-end moderno e crio projetos pessoais para praticar novas tecnologias.</p>
+    <section class="wrap split" id="sobre">
+      <h2 data-i18n="about">About</h2>
+      <div class="prose">
+        <p class="large" data-i18n="aboutLead">I work across the full cycle: new features, bug fixes, legacy maintenance and application modernization.</p>
+        <p data-i18n="aboutMore">At work, I focus on applications and their databases. In my own time, I study front-end development and build personal projects to practice.</p>
       </div>
     </section>
 
-    <section class="wrap" id="experiencia">
-      <h2><i>02</i> Experiência</h2>
-      <ol class="timeline">
+    <section class="wrap split" id="experiencia">
+      <h2 data-i18n="experience">Experience</h2>
+      <ol class="jobs">
         <li>
-          <div class="when">09/2022 – Atual</div>
-          <div class="card">
-            <h3>Analista de Desenvolvimento de Sistemas</h3>
-            <ul>
-              <li>Desenvolvimento e manutenção de aplicações em <strong>.NET Framework, .NET Core e .NET 6</strong>.</li>
-              <li>Criação e manutenção de <strong>stored procedures</strong> e da base de dados <strong>SQL Server</strong>.</li>
-              <li>Sustentação de sistemas em produção: análise de incidentes, correções e melhorias contínuas.</li>
-            </ul>
-            <p class="tags"><span>C#</span><span>.NET 6</span><span>SQL Server</span><span>T-SQL</span><span>Web</span></p>
-          </div>
+          <h3 data-i18n="job1">Systems Development Analyst</h3>
+          <p class="when" data-i18n="job1When"><time datetime="2022-09">September 2022</time> to present</p>
+          <ul>
+            <li data-i18n="job1a">Develop and maintain applications in .NET Framework, .NET Core and .NET 6.</li>
+            <li data-i18n="job1b">Create and maintain stored procedures and the SQL Server database.</li>
+            <li data-i18n="job1c">Support production systems: incident analysis, fixes and improvements.</li>
+          </ul>
         </li>
         <li>
-          <div class="when">07/2021 – 09/2022</div>
-          <div class="card">
-            <h3>Estagiário de Desenvolvimento Web <small>IQVIA</small></h3>
-            <ul>
-              <li>Desenvolvimento e manutenção de software em <strong>.NET Framework</strong>.</li>
-              <li>Manutenção do banco de dados <strong>SQL Server</strong> e desenvolvimento de stored procedures.</li>
-              <li>Promovido a Analista de Desenvolvimento de Sistemas.</li>
-            </ul>
-            <p class="tags"><span>C#</span><span>.NET Framework</span><span>SQL Server</span></p>
-          </div>
+          <h3 data-i18n="job2">Web Development Intern, IQVIA</h3>
+          <p class="when" data-i18n="job2When"><time datetime="2021-07">July 2021</time> to <time datetime="2022-09">September 2022</time></p>
+          <ul>
+            <li data-i18n="job2a">Developed and maintained software in .NET Framework.</li>
+            <li data-i18n="job2b">Maintained the SQL Server database and developed stored procedures.</li>
+            <li data-i18n="job2c">Promoted to Systems Development Analyst.</li>
+          </ul>
         </li>
       </ol>
     </section>
 
-    <section class="wrap" id="skills">
-      <h2><i>03</i> Skills</h2>
-      <div class="grid3">
-        <div class="card"><h3>Back-end</h3><p class="tags"><span>C#</span><span>.NET Framework</span><span>.NET Core</span><span>.NET 6</span><span>Web API / REST</span><span>Entity Framework</span></p></div>
-        <div class="card"><h3>Banco de dados</h3><p class="tags"><span>SQL Server</span><span>T-SQL</span><span>Stored Procedures</span><span>Modelagem</span><span>Migrations</span></p></div>
-        <div class="card"><h3>Front-end</h3><p class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>TypeScript</span><span>Next.js</span><span>Angular</span></p></div>
-        <div class="card"><h3>Ferramentas</h3><p class="tags"><span>Git</span><span>GitHub</span><span>Visual Studio</span><span>SSMS</span></p></div>
-        <div class="card"><h3>Idiomas</h3><p class="tags"><span>Português · Nativo</span><span>Inglês · Intermediário</span></p></div>
-        <div class="card"><h3>Formação</h3><p><strong>Ciências da Computação</strong><br>Universidade São Judas Tadeu · 2018 – 2022</p></div>
+    <section class="feature" id="projetos">
+      <div class="wrap">
+        <div class="feature-head">
+          <h2 data-i18n="api">Blog API</h2>
+          <div>
+            <p data-i18n="apiText">A study project: a REST API in C# with SQL Server migrations and JWT login. The token includes the user’s roles.</p>
+            <a class="btn light" href="https://github.com/RaphaelAbracos/.NET-6-API-EXAMPLE" target="_blank" rel="noopener" data-i18n="apiLink">View API code</a>
+          </div>
+        </div>
+
+        <div class="demo" id="demo">
+          <div class="source">
+            <h3 data-i18n="demoTitle">Find a category by ID</h3>
+<pre tabindex="0" aria-label="Excerpt from CategoryController.cs" data-i18n-label="codeLabel"><code><span>[HttpGet("v1/categories/{id:int}")]</span>
+<span>try</span>
+<span>{</span>
+<span>  var category = await context.Categories</span>
+<span>    .FirstOrDefaultAsync(x =&gt; x.Id == id);</span>
+<span data-for="404">  if (category == null)</span>
+<span data-for="404">    return NotFound(</span>
+<span data-for="404">      new ResultViewModel&lt;Category&gt;(</span>
+<span data-for="404">        "Conteúdo não encontrado"));</span>
+<span> </span>
+<span data-for="200" class="on">  return Ok(</span>
+<span data-for="200" class="on">    new ResultViewModel&lt;Category&gt;(category));</span>
+<span>}</span>
+<span data-for="500">catch (Exception e)</span>
+<span data-for="500">{</span>
+<span data-for="500">  return StatusCode(500,</span>
+<span data-for="500">    new ResultViewModel&lt;Category&gt;(</span>
+<span data-for="500">      "Falha interna no servidor"));</span>
+<span data-for="500">}</span></code></pre>
+            <p class="note" data-i18n="codeNote">Shortened excerpt from CategoryController.cs. The API returns messages in Portuguese.</p>
+          </div>
+          <div class="result">
+            <fieldset hidden>
+              <legend data-i18n="demoPick">Choose a scenario</legend>
+              <label><input type="radio" name="case" value="200" checked><span data-i18n="case200">Category exists</span></label>
+              <label><input type="radio" name="case" value="404"><span data-i18n="case404">Category does not exist</span></label>
+              <label><input type="radio" name="case" value="500"><span data-i18n="case500">Database unavailable</span></label>
+            </fieldset>
+            <div aria-live="polite">
+              <p class="status" id="status">200 OK</p>
+              <pre><code id="body">{
+  "data": {
+    "id": 1,
+    "name": "Backend",
+    "slug": "backend",
+    "posts": null
+  },
+  "errors": []
+}</code></pre>
+            </div>
+            <p class="note" data-i18n="demoNote">Sample response. This page does not call the API.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="wrap" id="projetos">
-      <h2><i>04</i> Projetos</h2>
-      <p class="muted">Projetos pessoais e de estudo, disponíveis no GitHub.</p>
-      <div class="grid3">
-        <a class="card proj" href="https://github.com/RaphaelAbracos/.NET-6-API-EXAMPLE" target="_blank" rel="noopener">
-          <h3>API de Blog em .NET 6</h3>
-          <p>API REST com controllers, Entity Framework, migrations, autenticação com roles e API key.</p>
-          <p class="tags"><span>C#</span><span>.NET 6</span><span>EF Core</span></p>
-        </a>
-        <a class="card proj" href="https://github.com/RaphaelAbracos/nextjsFirebase" target="_blank" rel="noopener">
-          <h3>Next.js + Firebase</h3>
-          <p>Aplicação web com Next.js integrada ao Firebase, publicada na Vercel.</p>
-          <p class="tags"><span>Next.js</span><span>Firebase</span><span>JavaScript</span></p>
-        </a>
-        <a class="card proj" href="https://github.com/RaphaelAbracos/pokedex-with-nextjs" target="_blank" rel="noopener">
-          <h3>Pokédex com Next.js</h3>
-          <p>Consumo de API pública, renderização no servidor e deploy contínuo.</p>
-          <p class="tags"><span>Next.js</span><span>API</span><span>Vercel</span></p>
-        </a>
-        <a class="card proj" href="https://github.com/RaphaelAbracos/NextJS-Boilerplate" target="_blank" rel="noopener">
-          <h3>NextJS Boilerplate</h3>
-          <p>Base de projeto com Next.js, styled-components, TypeScript e Jest.</p>
-          <p class="tags"><span>TypeScript</span><span>Jest</span></p>
-        </a>
-        <a class="card proj" href="https://github.com/RaphaelAbracos/BibliotecaAngular" target="_blank" rel="noopener">
-          <h3>Biblioteca em Angular</h3>
-          <p>Aplicação front-end criada com Angular CLI.</p>
-          <p class="tags"><span>Angular</span><span>TypeScript</span></p>
-        </a>
-        <a class="card proj more" href="https://github.com/RaphaelAbracos?tab=repositories" target="_blank" rel="noopener">
-          <h3>Ver todos os repositórios →</h3>
-          <p>Mais projetos em Node.js, React e outros estudos.</p>
-        </a>
+    <section class="wrap split" id="outros-projetos">
+      <h2 data-i18n="frontend">Front-end projects</h2>
+      <ul class="projects">
+        <li>
+          <h3><a href="https://github.com/RaphaelAbracos/pokedex-with-nextjs" target="_blank" rel="noopener" data-i18n="pokedex">Pokédex with Next.js</a></h3>
+          <p data-i18n="pokedexText">Shows each Pokémon’s image and stats with data from PokéAPI. Uses Next.js and Tailwind CSS.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/RaphaelAbracos/BibliotecaAngular" target="_blank" rel="noopener" data-i18n="library">Library in Angular</a></h3>
+          <p data-i18n="libraryText">Adds and lists books with title, author and page count. Uses Angular Material and TypeScript.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/RaphaelAbracos/NextJS-Boilerplate" target="_blank" rel="noopener" data-i18n="starter">Next.js starter</a></h3>
+          <p data-i18n="starterText">A starting point with TypeScript, styled-components and Jest tests.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="wrap split" id="tecnologias">
+      <h2 data-i18n="skills">Skills</h2>
+      <dl class="stack">
+        <div><dt>Back-end</dt><dd data-i18n="backend">C#, .NET, REST APIs, Entity Framework</dd></div>
+        <div><dt>Front-end</dt><dd>JavaScript, TypeScript, Next.js, Angular, HTML, CSS</dd></div>
+        <div><dt data-i18n="databases">Databases</dt><dd data-i18n="databasesList">SQL Server, T-SQL, stored procedures, data modeling, migrations</dd></div>
+        <div><dt data-i18n="tools">Tools</dt><dd>Git, GitHub, Visual Studio, SSMS</dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap split" id="formacao">
+      <h2 data-i18n="education">Education and languages</h2>
+      <div class="pair">
+        <div>
+          <h3 data-i18n="degree">Computer Science</h3>
+          <p data-i18n="degreeText">Universidade São Judas Tadeu<br>2018 to 2022</p>
+        </div>
+        <div>
+          <h3 data-i18n="languages">Portuguese and English</h3>
+          <p data-i18n="languagesText">Native Portuguese<br>Intermediate English</p>
+        </div>
       </div>
     </section>
 
-    <section class="wrap" id="contato">
-      <h2><i>05</i> Contato</h2>
-      <div class="card contact">
-        <p>Procurando um desenvolvedor .NET para seu time? Vamos conversar.</p>
-        <div class="cta">
-          <a class="btn primary" href="https://www.linkedin.com/in/raphael-batista-6254671a4/" target="_blank" rel="noopener">LinkedIn</a>
+    <section class="contact" id="contato">
+      <div class="wrap">
+        <h2 data-i18n="contact">Looking for a developer for your team?</h2>
+        <p data-i18n="contactText">Send me a message on LinkedIn. You can also print this CV or save it as a PDF.</p>
+        <div class="actions">
+          <a class="btn solid" href="https://www.linkedin.com/in/raphael-batista-6254671a4/" target="_blank" rel="noopener" data-i18n="linkedin">Message me on LinkedIn</a>
+          <button class="btn" id="print" type="button" data-i18n="print" hidden>Print CV</button>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="wrap foot">© <span id="year">2026</span> Raphael Batista · São Paulo, SP</footer>
+  <footer class="wrap foot">
+    <p>© <span id="year">2026</span> Raphael Batista</p>
+    <a href="#top" data-i18n="top">Back to top</a>
+  </footer>
+  <script src="js/pt-br.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
